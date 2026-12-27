@@ -2,6 +2,11 @@
 Changelog for package novatel_gps_msgs
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+5.1.1 (2026-12-27)
+------------------
+* Remove Kilted from CI and the README (`#166 <https://github.com/swri-robotics/novatel_gps_driver/issues/166>`_)
+* Contributors: David Anthony
+
 5.1.0 (2026-10-30)
 ------------------
 * Fixing INS decoding
